@@ -1,0 +1,341 @@
+ASSIGNMENT 1
+
+ALGORITHMS, PSEUDOCODE, AND FLOWCHARTS
+
+
+---
+
+PART A: BASIC INPUT AND PROCESSING
+
+
+---
+
+Question 1: Simple Interest Calculator
+
+Algorithm (Plain English)
+
+1. Start
+
+
+2. Read the principal amount
+
+
+3. Read the rate of interest
+
+
+4. Read the time
+
+
+5. Calculate simple interest using
+
+
+
+SI = (Principal × Rate × Time) / 100
+
+7. Stop
+
+
+
+
+---
+
+Pseudocode
+
+START
+INPUT principal
+INPUT rate
+INPUT time
+simpleInterest ← (principal × rate × time) / 100
+OUTPUT simpleInterest
+END
+
+
+---
+
+Flowchart
+
+┌───────┐
+  │ Start │
+  └───┬───┘
+      │
+  ┌───▼────────────┐
+  │ Input P, R, T  │
+  └───┬────────────┘
+      │
+  ┌───▼────────────────────────┐
+  │ SI = (P × R × T) / 100      │
+  └───┬────────────────────────┘
+      │
+  ┌───▼────────────┐
+  │ Display SI    │
+  └───┬────────────┘
+      │
+  ┌───▼───┐
+  │ Stop  │
+  └───────┘
+
+
+---
+
+Question 2: Temperature Converter (Celsius to Fahrenheit)
+
+Algorithm
+
+1. Start
+
+
+2. Read temperature in Celsius
+
+
+3. Convert to Fahrenheit using
+
+
+
+F = (C × 9/5) + 32
+
+5. Stop
+
+
+
+
+---
+
+Pseudocode
+
+START
+INPUT celsius
+fahrenheit ← (celsius × 9/5) + 32
+OUTPUT fahrenheit
+END
+
+
+---
+
+Flowchart
+
+┌───────┐
+  │ Start │
+  └───┬───┘
+      │
+  ┌───▼───────────┐
+  │ Input Celsius │
+  └───┬───────────┘
+      │
+  ┌───▼──────────────────────┐
+  │ F = (C × 9/5) + 32        │
+  └───┬──────────────────────┘
+      │
+  ┌───▼────────────┐
+  │ Display F     │
+  └───┬────────────┘
+      │
+  ┌───▼───┐
+  │ Stop  │
+  └───────┘
+
+
+---
+
+Question 3: Area and Perimeter of a Rectangle
+
+Algorithm
+
+1. Start
+
+
+2. Read length
+
+
+3. Read width
+
+
+4. Calculate area = length × width
+
+
+5. Calculate perimeter = 2 × (length + width)
+
+
+6. Display area and perimeter
+
+
+7. Stop
+
+
+
+
+---
+
+Pseudocode
+
+START
+INPUT length
+INPUT width
+area ← length × width
+perimeter ← 2 × (length + width)
+OUTPUT area
+OUTPUT perimeter
+END
+
+
+---
+
+Flowchart
+
+┌───────┐
+  │ Start │
+  └───┬───┘
+      │
+  ┌───▼──────────────┐
+  │ Input L and W    │
+  └───┬──────────────┘
+      │
+  ┌───▼──────────────┐
+  │ Area = L × W     │
+  └───┬──────────────┘
+      │
+  ┌───▼─────────────────────┐
+  │ Perimeter = 2(L + W)     │
+  └───┬─────────────────────┘
+      │
+  ┌───▼──────────────┐
+  │ Display results  │
+  └───┬──────────────┘
+      │
+  ┌───▼───┐
+  │ Stop  │
+  └───────┘
+
+
+---
+
+PART B: DECISION MAKING
+
+
+---
+
+Question 4: Even or Odd
+
+Algorithm
+
+1. Start
+
+
+2. Read a number
+
+
+3. If number ÷ 2 gives remainder 0, display “Even”
+
+
+4. Otherwise, display “Odd”
+
+
+5. Stop
+
+
+
+
+---
+
+Pseudocode
+
+START
+INPUT number
+IF number MOD 2 = 0 THEN
+    OUTPUT "Even"
+ELSE
+    OUTPUT "Odd"
+END IF
+END
+
+
+---
+
+Flowchart
+
+┌───────┐
+  │ Start │
+  └───┬───┘
+      │
+  ┌───▼───────────┐
+  │ Input Number  │
+  └───┬───────────┘
+      │
+  ┌───▼───────────────┐
+  │ Number MOD 2 = 0? │
+  └───┬───────┬───────┘
+      │Yes    │No
+      ▼       ▼
+ ┌────────┐ ┌────────┐
+ │ Even   │ │  Odd   │
+ └───┬────┘ └───┬────┘
+     │          │
+     └────┬─────┘
+          ▼
+      ┌───────┐
+      │ Stop  │
+      └───────┘
+
+
+---
+
+Question 5: Pass or Fail
+
+Algorithm
+
+1. Start
+
+
+2. Read student’s mark
+
+
+3. If mark ≥ 50, display “Pass”
+
+
+4. Otherwise, display “Fail”
+
+
+5. Stop
+
+
+
+
+---
+
+Pseudocode
+
+START
+INPUT mark
+IF mark ≥ 50 THEN
+    OUTPUT "Pass"
+ELSE
+    OUTPUT "Fail"
+END IF
+END
+
+
+---
+
+Flowchart
+
+┌───────┐
+  │ Start │
+  └───┬───┘
+      │
+  ┌───▼─────────┐
+  │ Input Mark  │
+  └───┬─────────┘
+      │
+  ┌───▼──────────────┐
+  │ Mark ≥ 50 ?      │
+  └───┬───────┬──────┘
+      │Yes    │No
+      ▼       ▼
+ ┌────────┐ ┌────────┐
+ │ Pass   │ │ Fail   │
+ └───┬────┘ └───┬────┘
+     │          │
+     └────┬─────┘
+          ▼
+      ┌───────┐
+      │ Stop  │
+      └────----
